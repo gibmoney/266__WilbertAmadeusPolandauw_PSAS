@@ -1,0 +1,66 @@
+[
+  {
+    "id": "maseru-city-highlights",
+    "name": "Maseru City Highlights",
+    "lat": -29.32,
+    "lng": 27.48,
+    "category": "city",
+    "description": "A simple starter destination for exploring Lesotho, centered around Maseru and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Maseru, Lesotho",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Maseru_City_CBD.jpg/960px-Maseru_City_CBD.jpg"
+  },
+  {
+    "id": "lesotho-national-museum",
+    "name": "National Museum of Lesotho",
+    "lat": -29.285,
+    "lng": 27.515,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Lesotho.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Maseru, Lesotho",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Maseru_City_CBD.jpg/960px-Maseru_City_CBD.jpg"
+  },
+  {
+    "id": "lesotho-historical-center",
+    "name": "Historical Center of Lesotho",
+    "lat": -29.25,
+    "lng": 27.55,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Lesotho.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Maseru, Lesotho",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Maseru_City_CBD.jpg/960px-Maseru_City_CBD.jpg"
+  }
+]

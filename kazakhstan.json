@@ -1,0 +1,66 @@
+[
+  {
+    "id": "astana-city-highlights",
+    "name": "Astana City Highlights",
+    "lat": 51.16,
+    "lng": 71.45,
+    "category": "city",
+    "description": "A simple starter destination for exploring Kazakhstan, centered around Astana and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Astana, Kazakhstan",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Astana_DSC04362_%287711355642%29.jpg/960px-Astana_DSC04362_%287711355642%29.jpg"
+  },
+  {
+    "id": "kazakhstan-national-museum",
+    "name": "National Museum of Kazakhstan",
+    "lat": 51.195,
+    "lng": 71.485,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Kazakhstan.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Astana, Kazakhstan",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Astana_DSC04362_%287711355642%29.jpg/960px-Astana_DSC04362_%287711355642%29.jpg"
+  },
+  {
+    "id": "kazakhstan-historical-center",
+    "name": "Historical Center of Kazakhstan",
+    "lat": 51.23,
+    "lng": 71.52,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Kazakhstan.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Astana, Kazakhstan",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Astana_DSC04362_%287711355642%29.jpg/960px-Astana_DSC04362_%287711355642%29.jpg"
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "gitega-city-highlights",
+    "name": "Gitega City Highlights",
+    "lat": -3.43,
+    "lng": 29.93,
+    "category": "city",
+    "description": "A simple starter destination for exploring Burundi, centered around Gitega and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Gitega, Burundi",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Dioc%C3%A8se_Gitega_y.jpg/960px-Dioc%C3%A8se_Gitega_y.jpg"
+  },
+  {
+    "id": "burundi-national-museum",
+    "name": "National Museum of Burundi",
+    "lat": -3.395,
+    "lng": 29.965,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Burundi.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Gitega, Burundi",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Dioc%C3%A8se_Gitega_y.jpg/960px-Dioc%C3%A8se_Gitega_y.jpg"
+  },
+  {
+    "id": "burundi-historical-center",
+    "name": "Historical Center of Burundi",
+    "lat": -3.36,
+    "lng": 30,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Burundi.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Gitega, Burundi",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Dioc%C3%A8se_Gitega_y.jpg/960px-Dioc%C3%A8se_Gitega_y.jpg"
+  }
+]

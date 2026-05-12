@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Search | Wandr</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="search">
+    <header class="site-header"><nav class="navbar" aria-label="Main navigation"><a class="brand" href="index.html">Wandr</a><div class="nav-links" id="site-menu"><a href="index.html">Home</a><a href="countries.html">Countries</a><a href="map.html">Map</a><a href="about.html">About</a><a href="auth.html">Auth</a></div><form class="nav-search" data-search-form><input id="search-page-input" type="search" placeholder="Search" aria-label="Search" /><button type="submit">Search</button></form><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button></nav></header>
+    <main>
+      <section class="page-title"><h1 id="search-label">Search results</h1><p>Filter matching countries and destinations by continent, category, and rating.</p></section>
+      <section class="search-layout">
+        <aside class="search-filter">
+          <h2>Filters</h2>
+          <h3>Continent</h3>
+          <label><input type="checkbox" name="continent-filter" value="Asia" /> Asia</label>
+          <label><input type="checkbox" name="continent-filter" value="Europe" /> Europe</label>
+          <label><input type="checkbox" name="continent-filter" value="Africa" /> Africa</label>
+          <label><input type="checkbox" name="continent-filter" value="Americas" /> Americas</label>
+          <label><input type="checkbox" name="continent-filter" value="Oceania" /> Oceania</label>
+          <h3>Category</h3>
+          <label><input type="checkbox" name="category-filter" value="cultural" /> Cultural</label>
+          <label><input type="checkbox" name="category-filter" value="beaches" /> Beaches</label>
+          <label><input type="checkbox" name="category-filter" value="natural" /> Natural</label>
+          <label><input type="checkbox" name="category-filter" value="mountains" /> Mountains</label>
+          <label><input type="checkbox" name="category-filter" value="city" /> City</label>
+          <h3>Rating</h3>
+          <label><input type="checkbox" name="rating-filter" value="4.5" /> 4.5+</label>
+          <label><input type="checkbox" name="rating-filter" value="4.8" /> 4.8+</label>
+        </aside>
+        <div class="card-grid" id="search-results"></div>
+      </section>
+    </main>
+    <footer class="site-footer"><div class="footer-grid"><div><h3>Wandr</h3><p>Search across country and destination JSON data.</p></div><div><h4>Explore</h4><a href="countries.html">Countries</a><a href="map.html">Map</a></div><div><h4>Examples</h4><a href="search.html?q=kyoto">Kyoto</a><a href="search.html?q=beach">Beach</a></div><div><h4>About</h4><a href="about.html">About</a></div></div></footer>
+    <script src="app.js"></script>
+  </body>
+</html>

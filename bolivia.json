@@ -1,0 +1,66 @@
+[
+  {
+    "id": "sucre-city-highlights",
+    "name": "Sucre City Highlights",
+    "lat": -19.02,
+    "lng": -65.26,
+    "category": "city",
+    "description": "A simple starter destination for exploring Bolivia, centered around Sucre and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Sucre, Bolivia",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Sucre_Ciudad_Bolivia.jpg/960px-Sucre_Ciudad_Bolivia.jpg"
+  },
+  {
+    "id": "bolivia-national-museum",
+    "name": "National Museum of Bolivia",
+    "lat": -18.985,
+    "lng": -65.225,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Bolivia.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Sucre, Bolivia",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Axe_Head_with_Animal_Decoration.jpg"
+  },
+  {
+    "id": "bolivia-historical-center",
+    "name": "Historical Center of Bolivia",
+    "lat": -18.95,
+    "lng": -65.19,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Bolivia.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Sucre, Bolivia",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Sucre_Ciudad_Bolivia.jpg/960px-Sucre_Ciudad_Bolivia.jpg"
+  }
+]

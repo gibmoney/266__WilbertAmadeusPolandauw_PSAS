@@ -1,0 +1,66 @@
+[
+  {
+    "id": "gaborone-city-highlights",
+    "name": "Gaborone City Highlights",
+    "lat": -24.63,
+    "lng": 25.9,
+    "category": "city",
+    "description": "A simple starter destination for exploring Botswana, centered around Gaborone and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Gaborone, Botswana",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/View_from_I-Tower_SE_20200712.jpg/960px-View_from_I-Tower_SE_20200712.jpg"
+  },
+  {
+    "id": "botswana-national-museum",
+    "name": "National Museum of Botswana",
+    "lat": -24.595,
+    "lng": 25.935,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Botswana.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Gaborone, Botswana",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Gaborone_National_Museum_20200211.jpg/960px-Gaborone_National_Museum_20200211.jpg"
+  },
+  {
+    "id": "botswana-historical-center",
+    "name": "Historical Center of Botswana",
+    "lat": -24.56,
+    "lng": 25.97,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Botswana.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Gaborone, Botswana",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/BCL_old_train_Monument_in_Selibe-Phikwe.jpg/960px-BCL_old_train_Monument_in_Selibe-Phikwe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+]

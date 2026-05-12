@@ -1,0 +1,66 @@
+[
+  {
+    "id": "south-tarawa-city-highlights",
+    "name": "South Tarawa City Highlights",
+    "lat": 1.33,
+    "lng": 172.98,
+    "category": "city",
+    "description": "A simple starter destination for exploring Kiribati, centered around South Tarawa and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "South Tarawa, Kiribati",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/South_Tarawa_from_the_air.jpg/960px-South_Tarawa_from_the_air.jpg"
+  },
+  {
+    "id": "kiribati-national-museum",
+    "name": "National Museum of Kiribati",
+    "lat": 1.365,
+    "lng": 173.015,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Kiribati.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "South Tarawa, Kiribati",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/South_Tarawa_from_the_air.jpg/960px-South_Tarawa_from_the_air.jpg"
+  },
+  {
+    "id": "kiribati-historical-center",
+    "name": "Historical Center of Kiribati",
+    "lat": 1.4,
+    "lng": 173.05,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Kiribati.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "South Tarawa, Kiribati",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/South_Tarawa_from_the_air.jpg/960px-South_Tarawa_from_the_air.jpg"
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "thimphu-city-highlights",
+    "name": "Thimphu City Highlights",
+    "lat": 27.47,
+    "lng": 89.63,
+    "category": "city",
+    "description": "A simple starter destination for exploring Bhutan, centered around Thimphu and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Thimphu, Bhutan",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Tashich%C3%B6dzong_Thimphu-2008-01-23.jpg/960px-Tashich%C3%B6dzong_Thimphu-2008-01-23.jpg"
+  },
+  {
+    "id": "bhutan-national-museum",
+    "name": "National Museum of Bhutan",
+    "lat": 27.505,
+    "lng": 89.665,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Bhutan.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Thimphu, Bhutan",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Tashich%C3%B6dzong_Thimphu-2008-01-23.jpg/960px-Tashich%C3%B6dzong_Thimphu-2008-01-23.jpg"
+  },
+  {
+    "id": "bhutan-historical-center",
+    "name": "Historical Center of Bhutan",
+    "lat": 27.54,
+    "lng": 89.7,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Bhutan.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Thimphu, Bhutan",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/Paro%2C_Paro%2C_Bhutan_%288026008882%29.jpg"
+  }
+]

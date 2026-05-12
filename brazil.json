@@ -1,0 +1,66 @@
+[
+  {
+    "id": "christ-the-redeemer",
+    "name": "Christ the Redeemer",
+    "lat": -22.9519,
+    "lng": -43.2105,
+    "category": "cultural",
+    "description": "Rio de Janeiro hilltop statue with sweeping views over beaches, mountains, and the city.",
+    "rating": 4.8,
+    "openingHours": "Usually 8 AM to 7 PM",
+    "entryFee": "Ticket required",
+    "address": "Corcovado, Rio de Janeiro",
+    "tips": [
+      "Check cloud cover",
+      "Take the train for views"
+    ],
+    "nearby": [
+      "Sugarloaf Mountain",
+      "Copacabana",
+      "Tijuca National Park"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Cristo_Redentor_-_Rio_de_Janeiro%2C_Brasil.jpg/960px-Cristo_Redentor_-_Rio_de_Janeiro%2C_Brasil.jpg"
+  },
+  {
+    "id": "brazil-national-museum",
+    "name": "National Museum of Brazil",
+    "lat": -15.755,
+    "lng": -47.845,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Brazil.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Brasília, Brazil",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Museu_nacional_logo.png"
+  },
+  {
+    "id": "brazil-historical-center",
+    "name": "Historical Center of Brazil",
+    "lat": -15.72,
+    "lng": -47.81,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Brazil.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Brasília, Brazil",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Cristo_Redentor_-_Rio_de_Janeiro%2C_Brasil.jpg/960px-Cristo_Redentor_-_Rio_de_Janeiro%2C_Brasil.jpg"
+  }
+]

@@ -1,0 +1,395 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wandr &mdash; Explore Every Corner</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+  <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+  <header>
+    <nav class="container">
+      <a href="index.html" class="nav-logo">Wand<span>r</span></a>
+      <ul class="nav-links">
+        <li><a href="countries.html" class="active">Countries</a></li>
+        <li><a href="map.html">Map</a></li>
+        <li><a href="search.html">Destinations</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="auth.html">Auth</a></li>
+      </ul>
+      <div class="nav-actions">
+        <form class="nav-search" data-search-form>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input type="search" placeholder="Search destinations..." />
+        </form>
+        <a href="map.html" class="btn btn-primary" style="font-size:.85rem;padding:10px 20px;">Plan Trip</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-inner">
+          <div class="hero-eyebrow">195 Countries &middot; 10,000+ Destinations</div>
+          <h1>Discover the world's <em>hidden wonders</em></h1>
+          <p class="hero-desc">
+            Curated travel guides for every corner of the globe &mdash; from iconic landmarks to the off-beaten paths that
+            make memories.
+          </p>
+          <form class="hero-search" data-search-form>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6b7b70" stroke-width="2">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <input type="search" placeholder="Search a country or city..." />
+            <button class="btn btn-primary" type="submit">Explore</button>
+          </form>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-num">195</div>
+              <div class="stat-label">Countries covered</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">10k+</div>
+              <div class="stat-label">Destinations</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">4.9&starf;</div>
+              <div class="stat-label">Avg. rating</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-badge hero-badge-1">
+        <div class="badge-title"><span class="badge-dot"></span>Kyoto, Japan</div>
+        <div class="badge-sub">Trending this season</div>
+        <div class="badge-stars">&starf;&starf;&starf;&starf;&starf;</div>
+      </div>
+      <div class="hero-badge hero-badge-2">
+        <div class="badge-title">World Explorer</div>
+        <div class="badge-sub">42 countries visited</div>
+      </div>
+    </section>
+    <section class="countries-section" id="countries">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-tag">Browse by Country</span>
+            <h2 class="section-title">Where do you want to go?</h2>
+          </div>
+          <a href="countries.html" class="btn btn-outline">View all countries &rarr;</a>
+        </div>
+
+        <div class="countries-grid">
+          <a href="country.html?id=japan" class="country-card c1 reveal reveal-delay-1">
+            <div class="country-card-pattern"></div>
+            <div class="country-card-overlay"></div>
+            <div class="country-card-body">
+              <div class="country-flag">JP</div>
+              <div class="country-name">Japan</div>
+              <div class="country-count">148 destinations</div>
+            </div>
+          </a>
+          <a href="country.html?id=italy" class="country-card c2 reveal reveal-delay-2">
+            <div class="country-card-pattern"></div>
+            <div class="country-card-overlay"></div>
+            <div class="country-card-body">
+              <div class="country-flag">IT</div>
+              <div class="country-name">Italy</div>
+              <div class="country-count">203 destinations</div>
+            </div>
+          </a>
+          <a href="country.html?id=brazil" class="country-card c3 reveal reveal-delay-3">
+            <div class="country-card-pattern"></div>
+            <div class="country-card-overlay"></div>
+            <div class="country-card-body">
+              <div class="country-flag">BR</div>
+              <div class="country-name">Brazil</div>
+              <div class="country-count">119 destinations</div>
+            </div>
+          </a>
+          <a href="country.html?id=morocco" class="country-card c4 reveal reveal-delay-4">
+            <div class="country-card-pattern"></div>
+            <div class="country-card-overlay"></div>
+            <div class="country-card-body">
+              <div class="country-flag">MA</div>
+              <div class="country-name">Morocco</div>
+              <div class="country-count">87 destinations</div>
+            </div>
+          </a>
+          <a href="country.html?id=new-zealand" class="country-card c5 reveal reveal-delay-4">
+            <div class="country-card-pattern"></div>
+            <div class="country-card-overlay"></div>
+            <div class="country-card-body">
+              <div class="country-flag">NZ</div>
+              <div class="country-name">New Zealand</div>
+              <div class="country-count">94 destinations</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="map-section" id="map">
+      <div class="container">
+        <span class="section-tag reveal">Interactive Map</span>
+        <h2 class="section-title reveal reveal-delay-1">Explore the world</h2>
+        <div class="map-wrapper reveal reveal-delay-2">
+          <div id="world-map"></div>
+        </div>
+        <div class="map-legend reveal reveal-delay-3">
+          <div class="legend-item">
+            <span class="legend-dot popular"></span>Popular destinations
+          </div>
+          <div class="legend-item">
+            <span class="legend-dot hidden-gem"></span>Hidden gems
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="destinations-section" id="destinations">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-tag">Editor's Picks</span>
+            <h2 class="section-title">Featured destinations</h2>
+          </div>
+          <a href="search.html" class="btn btn-outline">See all &rarr;</a>
+        </div>
+
+        <div class="destinations-grid">
+          <a href="destination.html?id=fushimi-inari" class="dest-card dest-card-main d1 reveal reveal-delay-1">
+            <div class="dest-overlay"></div>
+            <div class="dest-body">
+              <div class="dest-region">Asia &middot; Japan</div>
+              <div class="dest-name">Fushimi Inari Shrine, Kyoto</div>
+              <div class="dest-meta">
+                <span class="dest-tag">Cultural</span>
+                <span class="dest-tag">UNESCO</span>
+                <span class="dest-rating"><strong>4.9</strong> &middot; 3.2k reviews</span>
+              </div>
+            </div>
+          </a>
+          <a href="country.html?id=italy" class="dest-card dest-card-sm d2 reveal reveal-delay-2">
+            <div class="dest-overlay"></div>
+            <div class="dest-body">
+              <div class="dest-region">Europe &middot; Italy</div>
+              <div class="dest-name">Amalfi Coast</div>
+              <div class="dest-meta">
+                <span class="dest-tag">Scenic</span>
+                <span class="dest-rating"><strong>4.8</strong> &middot; 1.8k reviews</span>
+              </div>
+            </div>
+          </a>
+          <a href="country.html?id=morocco" class="dest-card dest-card-sm d3 reveal reveal-delay-3">
+            <div class="dest-overlay"></div>
+            <div class="dest-body">
+              <div class="dest-region">Africa &middot; Morocco</div>
+              <div class="dest-name">Sahara Desert Camp</div>
+              <div class="dest-meta">
+                <span class="dest-tag">Adventure</span>
+                <span class="dest-rating"><strong>4.7</strong> &middot; 940 reviews</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="features-section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Why Wandr</span>
+          <h2 class="section-title reveal">Your trusted travel companion</h2>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card reveal reveal-delay-1">
+            <div class="feature-icon fi-green" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 6.5l5-2 8 3 5-2v12l-5 2-8-3-5 2z"></path><path d="M8 4.5v12"></path><path d="M16 7.5v12"></path></svg>
+            </div>
+            <h3 class="feature-title">Interactive Maps</h3>
+            <p class="feature-desc">Explore every destination with live maps powered by OpenStreetMap and Leaflet.js &mdash;
+              zoom in on every alley and landmark.</p>
+          </article>
+          <article class="feature-card reveal reveal-delay-2">
+            <div class="feature-icon fi-orange" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 20h4l11-11a2.8 2.8 0 0 0-4-4L4 16z"></path><path d="M13.5 6.5l4 4"></path></svg>
+            </div>
+            <h3 class="feature-title">Curated Guides</h3>
+            <p class="feature-desc">Every entry is hand-researched. No algorithmic filler &mdash; just genuine insight from
+              people who've been there.</p>
+          </article>
+          <article class="feature-card reveal reveal-delay-3">
+            <div class="feature-icon fi-blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18"></path><path d="M12 3c2.5 2.4 3.8 5.4 3.8 9s-1.3 6.6-3.8 9"></path><path d="M12 3c-2.5 2.4-3.8 5.4-3.8 9s1.3 6.6 3.8 9"></path></svg>
+            </div>
+            <h3 class="feature-title">195 Countries</h3>
+            <p class="feature-desc">Full global coverage, from crowded capitals to micro-nations most maps forget to
+              label.</p>
+          </article>
+          <article class="feature-card reveal reveal-delay-4">
+            <div class="feature-icon fi-gold" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8-4.3-4.1 5.9-.9z"></path></svg>
+            </div>
+            <h3 class="feature-title">Traveller Reviews</h3>
+            <p class="feature-desc">Ratings and tips from a community of real travellers &mdash; filtered, verified, and worth
+              reading.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="cta-band">
+      <div class="container">
+        <h2>Get weekly destination drops</h2>
+        <p>Hidden gems, seasonal picks, and travel tips &mdash; straight to your inbox.</p>
+        <div style="display:flex;justify-content:center;">
+          <form class="newsletter-form" data-newsletter>
+            <input type="email" placeholder="your@email.com" required />
+            <button class="btn btn-white" type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">Wand<span>r</span></div>
+          <p>The world is too big to stay in one place. Wandr helps you discover every corner of it, one destination at
+            a time.</p>
+          <div class="footer-social">
+            <div class="social-btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l16 16"/><path d="M4 20L20 4"/></svg>
+            </div>
+            <div class="social-btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </div>
+            <div class="social-btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </div>
+            <div class="social-btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33 2.78 2.78 0 0 0 1.94 2c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+            </div>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="countries.html">Countries A-Z</a></li>
+            <li><a href="search.html">Top Destinations</a></li>
+            <li><a href="search.html?q=hidden">Hidden Gems</a></li>
+            <li><a href="search.html?q=seasonal">Seasonal Picks</a></li>
+            <li><a href="map.html">Interactive Map</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="search.html?q=beaches">Beaches</a></li>
+            <li><a href="search.html?q=mountains">Mountains</a></li>
+            <li><a href="search.html?q=cultural">Cultural Sites</a></li>
+            <li><a href="search.html?q=city">City Breaks</a></li>
+            <li><a href="search.html?q=adventure">Adventure</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="about.html">Blog</a></li>
+            <li><a href="about.html#contact">Contribute</a></li>
+            <li><a href="about.html#contact">Contact</a></li>
+            <li><a href="about.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Wandr. All rights reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="about.html">Terms</a>
+          <a href="about.html">Privacy</a>
+          <a href="about.html">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+  <script>
+    const map = L.map('world-map', {
+      center: [20, 0],
+      zoom: 2,
+      zoomControl: true,
+      scrollWheelZoom: false,
+      worldCopyJump: true
+    });
+
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+      maxZoom: 18
+    }).addTo(map);
+    const markerLayer = L.layerGroup().addTo(map);
+    let homepageDestinations = [];
+
+    function renderHomepageMarkers() {
+      markerLayer.clearLayers();
+      homepageDestinations.forEach(d => {
+        const type = Number(d.rating) >= 4.7 ? 'popular' : 'hidden';
+        const color = type === 'popular' ? '#c4612d' : '#c9962a';
+        d.type = type;
+        const icon = L.divIcon({
+          className: '',
+          html: `<div style="
+            width:14px;height:14px;border-radius:50%;
+            background:${color};border:2.5px solid white;
+            box-shadow:0 2px 6px rgba(0,0,0,.35);
+          "></div>`,
+          iconSize: [14, 14],
+          iconAnchor: [7, 7]
+        });
+        worldMarkerPositions(map, d).forEach(([lat, lng]) => {
+          L.marker([lat, lng], { icon })
+            .addTo(markerLayer)
+            .bindPopup(`<strong>${d.name}</strong><br><small>${d.type === 'popular' ? 'Popular' : 'Hidden Gem'}</small>`);
+        });
+      });
+    }
+
+    map.on('moveend zoomend', renderHomepageMarkers);
+
+    fetch('data/destinations.json')
+      .then(response => response.json())
+      .then(destinations => {
+        homepageDestinations = destinations.filter(d => Number.isFinite(Number(d.lat)) && Number.isFinite(Number(d.lng)));
+        renderHomepageMarkers();
+      })
+      .catch(error => {
+        console.error('Unable to load destination markers', error);
+      });
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          observer.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+
+</html>

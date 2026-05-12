@@ -1,0 +1,66 @@
+[
+  {
+    "id": "london-city-highlights",
+    "name": "London City Highlights",
+    "lat": 51.5,
+    "lng": -0.08,
+    "category": "city",
+    "description": "A simple starter destination for exploring United Kingdom, centered around London and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "London, United Kingdom",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/London_Skyline_%28125508655%29.jpeg/960px-London_Skyline_%28125508655%29.jpeg"
+  },
+  {
+    "id": "united-kingdom-national-museum",
+    "name": "National Museum of United Kingdom",
+    "lat": 51.535,
+    "lng": -0.045,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of United Kingdom.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "London, United Kingdom",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/London_Skyline_%28125508655%29.jpeg/960px-London_Skyline_%28125508655%29.jpeg"
+  },
+  {
+    "id": "united-kingdom-historical-center",
+    "name": "Historical Center of United Kingdom",
+    "lat": 51.57,
+    "lng": -0.01,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of United Kingdom.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "London, United Kingdom",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/London_Skyline_%28125508655%29.jpeg/960px-London_Skyline_%28125508655%29.jpeg"
+  }
+]

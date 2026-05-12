@@ -1,0 +1,66 @@
+[
+  {
+    "id": "dhaka-city-highlights",
+    "name": "Dhaka City Highlights",
+    "lat": 23.72,
+    "lng": 90.4,
+    "category": "city",
+    "description": "A simple starter destination for exploring Bangladesh, centered around Dhaka and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Dhaka, Bangladesh",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Drone_view_from_Kamal_Atat%C3%BCrk_Avenue.jpg/960px-Drone_view_from_Kamal_Atat%C3%BCrk_Avenue.jpg"
+  },
+  {
+    "id": "bangladesh-national-museum",
+    "name": "National Museum of Bangladesh",
+    "lat": 23.755,
+    "lng": 90.435,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Bangladesh.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Dhaka, Bangladesh",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Bangladesh_National_Museum_southern_side_%2801%29.jpg/960px-Bangladesh_National_Museum_southern_side_%2801%29.jpg"
+  },
+  {
+    "id": "bangladesh-historical-center",
+    "name": "Historical Center of Bangladesh",
+    "lat": 23.79,
+    "lng": 90.47,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Bangladesh.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Dhaka, Bangladesh",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Stralsund%2C_Altstadt_%282011-05-21%29_4.JPG/960px-Stralsund%2C_Altstadt_%282011-05-21%29_4.JPG"
+  }
+]

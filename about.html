@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | Wandr</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="about">
+    <header class="site-header"><nav class="navbar" aria-label="Main navigation"><a class="brand" href="index.html">Wandr</a><div class="nav-links" id="site-menu"><a href="index.html">Home</a><a href="countries.html">Countries</a><a href="map.html">Map</a><a href="about.html" aria-current="page">About</a><a href="auth.html">Auth</a></div><form class="nav-search" data-search-form><input type="search" placeholder="Search Wandr" aria-label="Search" /><button type="submit">Search</button></form><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button></nav></header>
+    <main>
+      <section class="page-title"><h1>About Wandr</h1><p>Wandr is a basic static travel app built with HTML, CSS, JavaScript, Leaflet, and local JSON files.</p></section>
+      <section class="about-profile" aria-labelledby="about-wilbert">
+        <article>
+          <h2 id="about-wilbert">About me</h2>
+          <p>Wilbert is a freelance web developer based in Surabaya, East Java, Indonesia, with a sharp eye for detail and a methodical approach to building things from the ground up. Currently in the early stages of his career, he is actively honing his skills across HTML, CSS, JavaScript, and mapping technologies like Leaflet.js and OpenStreetMap. His passion for both travel and technology converges in Wandr, a travel web application he is building as a flagship portfolio piece designed to help explorers discover destinations with an interactive, map-driven experience. When he's not deep in code, Wilbert is researching markets, exploring passive income avenues, and thinking several moves ahead. He approaches every project with the same mindset: precise, strategic, and built to last.</p>
+        </article>
+        <article>
+          <h2>Fun facts</h2>
+          <ul class="auth-facts">
+            <li>A passport color can hint at a country's region, history, or political connection.</li>
+            <li>The shortest commercial flight in the world can take less than two minutes.</li>
+            <li>Maps can look different depending on projection, because a round Earth is being shown on a flat screen.</li>
+          </ul>
+        </article>
+      </section>
+      <section class="detail-grid">
+        <article><h2>What Wandr is</h2><p>A lightweight country and destination explorer with no authentication, no backend, and no build system.</p></article>
+        <article><h2>Data structure</h2><p>The app loads <strong>data/countries.json</strong> for country metadata and one JSON file per country under <strong>data/countries/</strong>.</p></article>
+        <article><h2>Map attribution</h2><p>Maps use Leaflet with OpenStreetMap tiles. OpenStreetMap attribution is shown on every map view.</p></article>
+        <article id="contact"><h2>Contribute</h2><p>To contribute, add or edit destination objects in the relevant country JSON file. Keep id, name, lat, lng, category, description, rating, and tips filled in.</p><a class="button" href="countries.html">Browse countries</a></article>
+      </section>
+    </main>
+    <footer class="site-footer"><div class="footer-grid"><div><h3>Wandr</h3><p>Plain frontend travel exploration.</p></div><div><h4>Explore</h4><a href="index.html">Home</a><a href="countries.html">Countries</a></div><div><h4>Maps</h4><a href="map.html">World explorer</a><a href="https://www.openstreetmap.org/copyright">OSM attribution</a></div><div><h4>Contact</h4><a href="#contact">Contribute</a></div></div></footer>
+    <script src="app.js"></script>
+  </body>
+</html>

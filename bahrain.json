@@ -1,0 +1,66 @@
+[
+  {
+    "id": "manama-city-highlights",
+    "name": "Manama City Highlights",
+    "lat": 26.23,
+    "lng": 50.57,
+    "category": "city",
+    "description": "A simple starter destination for exploring Bahrain, centered around Manama and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Manama, Bahrain",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Manama%2C_Bahrain_Decembre_2014.jpg/960px-Manama%2C_Bahrain_Decembre_2014.jpg"
+  },
+  {
+    "id": "bahrain-national-museum",
+    "name": "National Museum of Bahrain",
+    "lat": 26.265,
+    "lng": 50.605,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Bahrain.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Manama, Bahrain",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Bahrain_National_Museum_Exterior.jpg"
+  },
+  {
+    "id": "bahrain-historical-center",
+    "name": "Historical Center of Bahrain",
+    "lat": 26.3,
+    "lng": 50.64,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Bahrain.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Manama, Bahrain",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Bellin_-_Karte_von_der_K%C3%BCste_von_Arabien_c.1745_%28crop%29.png"
+  }
+]

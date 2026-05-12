@@ -1,0 +1,66 @@
+[
+  {
+    "id": "riga-city-highlights",
+    "name": "Riga City Highlights",
+    "lat": 56.95,
+    "lng": 24.1,
+    "category": "city",
+    "description": "A simple starter destination for exploring Latvia, centered around Riga and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Riga, Latvia",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Riga_%2833844464828%29.jpg/960px-Riga_%2833844464828%29.jpg"
+  },
+  {
+    "id": "latvia-national-museum",
+    "name": "National Museum of Latvia",
+    "lat": 56.985,
+    "lng": 24.135,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Latvia.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Riga, Latvia",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Riga_%2833844464828%29.jpg/960px-Riga_%2833844464828%29.jpg"
+  },
+  {
+    "id": "latvia-historical-center",
+    "name": "Historical Center of Latvia",
+    "lat": 57.02,
+    "lng": 24.17,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Latvia.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Riga, Latvia",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Riga_%2833844464828%29.jpg/960px-Riga_%2833844464828%29.jpg"
+  }
+]

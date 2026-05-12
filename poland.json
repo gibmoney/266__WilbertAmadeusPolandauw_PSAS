@@ -1,0 +1,66 @@
+[
+  {
+    "id": "warsaw-city-highlights",
+    "name": "Warsaw City Highlights",
+    "lat": 52.25,
+    "lng": 21,
+    "category": "city",
+    "description": "A simple starter destination for exploring Poland, centered around Warsaw and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Warsaw, Poland",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Aleja_Niepdleglosci_Warsaw_2022_aerial_%28cropped%29.jpg/960px-Aleja_Niepdleglosci_Warsaw_2022_aerial_%28cropped%29.jpg"
+  },
+  {
+    "id": "poland-national-museum",
+    "name": "National Museum of Poland",
+    "lat": 52.285,
+    "lng": 21.035,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Poland.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Warsaw, Poland",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Aleja_Niepdleglosci_Warsaw_2022_aerial_%28cropped%29.jpg/960px-Aleja_Niepdleglosci_Warsaw_2022_aerial_%28cropped%29.jpg"
+  },
+  {
+    "id": "poland-historical-center",
+    "name": "Historical Center of Poland",
+    "lat": 52.32,
+    "lng": 21.07,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Poland.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Warsaw, Poland",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Aleja_Niepdleglosci_Warsaw_2022_aerial_%28cropped%29.jpg/960px-Aleja_Niepdleglosci_Warsaw_2022_aerial_%28cropped%29.jpg"
+  }
+]

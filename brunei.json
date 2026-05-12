@@ -1,0 +1,66 @@
+[
+  {
+    "id": "bandar-seri-begawan-city-highlights",
+    "name": "Bandar Seri Begawan City Highlights",
+    "lat": 4.88,
+    "lng": 114.93,
+    "category": "city",
+    "description": "A simple starter destination for exploring Brunei, centered around Bandar Seri Begawan and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Bandar Seri Begawan, Brunei",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Brunei_Fireworks_%26_Drone_Light_Show_2024_12.jpg/960px-Brunei_Fireworks_%26_Drone_Light_Show_2024_12.jpg"
+  },
+  {
+    "id": "brunei-national-museum",
+    "name": "National Museum of Brunei",
+    "lat": 4.915,
+    "lng": 114.965,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Brunei.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Bandar Seri Begawan, Brunei",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Brunei_Fireworks_%26_Drone_Light_Show_2024_12.jpg/960px-Brunei_Fireworks_%26_Drone_Light_Show_2024_12.jpg"
+  },
+  {
+    "id": "brunei-historical-center",
+    "name": "Historical Center of Brunei",
+    "lat": 4.95,
+    "lng": 115,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Brunei.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Bandar Seri Begawan, Brunei",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Brunei_Fireworks_%26_Drone_Light_Show_2024_12.jpg/960px-Brunei_Fireworks_%26_Drone_Light_Show_2024_12.jpg"
+  }
+]

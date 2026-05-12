@@ -1,0 +1,66 @@
+[
+  {
+    "id": "minsk-city-highlights",
+    "name": "Minsk City Highlights",
+    "lat": 53.9,
+    "lng": 27.57,
+    "category": "city",
+    "description": "A simple starter destination for exploring Belarus, centered around Minsk and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Minsk, Belarus",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/View_of_Minsk_%28180819%29_09.jpg/960px-View_of_Minsk_%28180819%29_09.jpg"
+  },
+  {
+    "id": "belarus-national-museum",
+    "name": "National Museum of Belarus",
+    "lat": 53.935,
+    "lng": 27.605,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Belarus.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Minsk, Belarus",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Building_of_the_National_Arts_Museum_of_Belarus_20190502.jpg/960px-Building_of_the_National_Arts_Museum_of_Belarus_20190502.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+    "id": "belarus-historical-center",
+    "name": "Historical Center of Belarus",
+    "lat": 53.97,
+    "lng": 27.64,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Belarus.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Minsk, Belarus",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/View_of_Minsk_%28180819%29_09.jpg/960px-View_of_Minsk_%28180819%29_09.jpg"
+  }
+]

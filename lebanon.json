@@ -1,0 +1,66 @@
+[
+  {
+    "id": "beirut-city-highlights",
+    "name": "Beirut City Highlights",
+    "lat": 33.87,
+    "lng": 35.5,
+    "category": "city",
+    "description": "A simple starter destination for exploring Lebanon, centered around Beirut and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Beirut, Lebanon",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Beirut_close_to_plane_descent.jpg/960px-Beirut_close_to_plane_descent.jpg"
+  },
+  {
+    "id": "lebanon-national-museum",
+    "name": "National Museum of Lebanon",
+    "lat": 33.905,
+    "lng": 35.535,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Lebanon.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Beirut, Lebanon",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Beirut_close_to_plane_descent.jpg/960px-Beirut_close_to_plane_descent.jpg"
+  },
+  {
+    "id": "lebanon-historical-center",
+    "name": "Historical Center of Lebanon",
+    "lat": 33.94,
+    "lng": 35.57,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Lebanon.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Beirut, Lebanon",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Beirut_close_to_plane_descent.jpg/960px-Beirut_close_to_plane_descent.jpg"
+  }
+]

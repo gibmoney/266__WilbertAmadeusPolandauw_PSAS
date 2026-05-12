@@ -1,0 +1,66 @@
+[
+  {
+    "id": "monrovia-city-highlights",
+    "name": "Monrovia City Highlights",
+    "lat": 6.3,
+    "lng": -10.8,
+    "category": "city",
+    "description": "A simple starter destination for exploring Liberia, centered around Monrovia and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Monrovia, Liberia",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Liberia%2C_Africa_-_panoramio_%28256%29.jpg/960px-Liberia%2C_Africa_-_panoramio_%28256%29.jpg"
+  },
+  {
+    "id": "liberia-national-museum",
+    "name": "National Museum of Liberia",
+    "lat": 6.335,
+    "lng": -10.765,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Liberia.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Monrovia, Liberia",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Liberia%2C_Africa_-_panoramio_%28256%29.jpg/960px-Liberia%2C_Africa_-_panoramio_%28256%29.jpg"
+  },
+  {
+    "id": "liberia-historical-center",
+    "name": "Historical Center of Liberia",
+    "lat": 6.37,
+    "lng": -10.73,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Liberia.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Monrovia, Liberia",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Liberia%2C_Africa_-_panoramio_%28256%29.jpg/960px-Liberia%2C_Africa_-_panoramio_%28256%29.jpg"
+  }
+]

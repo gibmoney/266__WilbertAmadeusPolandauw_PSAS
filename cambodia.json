@@ -1,0 +1,66 @@
+[
+  {
+    "id": "phnom-penh-city-highlights",
+    "name": "Phnom Penh City Highlights",
+    "lat": 11.55,
+    "lng": 104.92,
+    "category": "city",
+    "description": "A simple starter destination for exploring Cambodia, centered around Phnom Penh and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Phnom Penh, Cambodia",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Phnom_Penh_skyline_from_TK_district_Dec_2024.jpg/960px-Phnom_Penh_skyline_from_TK_district_Dec_2024.jpg"
+  },
+  {
+    "id": "cambodia-national-museum",
+    "name": "National Museum of Cambodia",
+    "lat": 11.585,
+    "lng": 104.955,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Cambodia.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Phnom Penh, Cambodia",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Phnom_Penh_skyline_from_TK_district_Dec_2024.jpg/960px-Phnom_Penh_skyline_from_TK_district_Dec_2024.jpg"
+  },
+  {
+    "id": "cambodia-historical-center",
+    "name": "Historical Center of Cambodia",
+    "lat": 11.62,
+    "lng": 104.99,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Cambodia.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Phnom Penh, Cambodia",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Phnom_Penh_skyline_from_TK_district_Dec_2024.jpg/960px-Phnom_Penh_skyline_from_TK_district_Dec_2024.jpg"
+  }
+]

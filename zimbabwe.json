@@ -1,0 +1,66 @@
+[
+  {
+    "id": "harare-city-highlights",
+    "name": "Harare City Highlights",
+    "lat": -17.82,
+    "lng": 31.03,
+    "category": "city",
+    "description": "A simple starter destination for exploring Zimbabwe, centered around Harare and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Harare, Zimbabwe",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Crowne_Plaza%2C_Harare.png/960px-Crowne_Plaza%2C_Harare.png"
+  },
+  {
+    "id": "zimbabwe-national-museum",
+    "name": "National Museum of Zimbabwe",
+    "lat": -17.785,
+    "lng": 31.065,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Zimbabwe.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Harare, Zimbabwe",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Crowne_Plaza%2C_Harare.png/960px-Crowne_Plaza%2C_Harare.png"
+  },
+  {
+    "id": "zimbabwe-historical-center",
+    "name": "Historical Center of Zimbabwe",
+    "lat": -17.75,
+    "lng": 31.1,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Zimbabwe.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Harare, Zimbabwe",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Crowne_Plaza%2C_Harare.png/960px-Crowne_Plaza%2C_Harare.png"
+  }
+]

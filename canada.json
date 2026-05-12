@@ -1,0 +1,66 @@
+[
+  {
+    "id": "ottawa-city-highlights",
+    "name": "Ottawa City Highlights",
+    "lat": 45.42,
+    "lng": -75.7,
+    "category": "city",
+    "description": "A simple starter destination for exploring Canada, centered around Ottawa and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Ottawa, Canada",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Parliament-Ottawa.jpg/960px-Parliament-Ottawa.jpg"
+  },
+  {
+    "id": "canada-national-museum",
+    "name": "National Museum of Canada",
+    "lat": 45.455,
+    "lng": -75.665,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Canada.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Ottawa, Canada",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Parliament-Ottawa.jpg/960px-Parliament-Ottawa.jpg"
+  },
+  {
+    "id": "canada-historical-center",
+    "name": "Historical Center of Canada",
+    "lat": 45.49,
+    "lng": -75.63,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Canada.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Ottawa, Canada",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Parliament-Ottawa.jpg/960px-Parliament-Ottawa.jpg"
+  }
+]

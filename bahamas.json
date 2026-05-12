@@ -1,0 +1,66 @@
+[
+  {
+    "id": "nassau-city-highlights",
+    "name": "Nassau City Highlights",
+    "lat": 25.08,
+    "lng": -77.35,
+    "category": "city",
+    "description": "A simple starter destination for exploring Bahamas, centered around Nassau and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Nassau, Bahamas",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Beautiful_City_of_Nassau_-_panoramio.jpg/960px-Beautiful_City_of_Nassau_-_panoramio.jpg"
+  },
+  {
+    "id": "bahamas-national-museum",
+    "name": "National Museum of Bahamas",
+    "lat": 25.115,
+    "lng": -77.315,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Bahamas.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Nassau, Bahamas",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/45596_Bahamas_%288277300548%29.jpg/960px-45596_Bahamas_%288277300548%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+    "id": "bahamas-historical-center",
+    "name": "Historical Center of Bahamas",
+    "lat": 25.15,
+    "lng": -77.28,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Bahamas.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Nassau, Bahamas",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Beautiful_City_of_Nassau_-_panoramio.jpg/960px-Beautiful_City_of_Nassau_-_panoramio.jpg"
+  }
+]

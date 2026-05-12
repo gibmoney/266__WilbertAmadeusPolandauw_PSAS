@@ -1,0 +1,66 @@
+[
+  {
+    "id": "nairobi-city-highlights",
+    "name": "Nairobi City Highlights",
+    "lat": -1.28,
+    "lng": 36.82,
+    "category": "city",
+    "description": "A simple starter destination for exploring Kenya, centered around Nairobi and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Nairobi, Kenya",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Nairobi_skyline_from_Gem_Hotel.jpg/960px-Nairobi_skyline_from_Gem_Hotel.jpg"
+  },
+  {
+    "id": "kenya-national-museum",
+    "name": "National Museum of Kenya",
+    "lat": -1.245,
+    "lng": 36.855,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Kenya.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Nairobi, Kenya",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Nairobi_skyline_from_Gem_Hotel.jpg/960px-Nairobi_skyline_from_Gem_Hotel.jpg"
+  },
+  {
+    "id": "kenya-historical-center",
+    "name": "Historical Center of Kenya",
+    "lat": -1.21,
+    "lng": 36.89,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Kenya.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Nairobi, Kenya",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Nairobi_skyline_from_Gem_Hotel.jpg/960px-Nairobi_skyline_from_Gem_Hotel.jpg"
+  }
+]

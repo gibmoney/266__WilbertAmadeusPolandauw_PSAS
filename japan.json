@@ -1,0 +1,68 @@
+[
+  {
+    "id": "fushimi-inari",
+    "name": "Fushimi Inari Taisha",
+    "lat": 34.9671,
+    "lng": 135.7727,
+    "category": "cultural",
+    "description": "A Kyoto shrine famous for thousands of vermilion torii gates winding through forested trails.",
+    "rating": 4.9,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "68 Fukakusa Yabunouchicho, Fushimi Ward, Kyoto",
+    "tips": [
+      "Visit before 8 AM for quieter trails",
+      "Wear comfortable shoes for the upper path"
+    ],
+    "nearby": [
+      "Tofuku-ji Temple",
+      "Nishiki Market",
+      "Kiyomizu-dera"
+    ],
+    "image": "assets/images/japan_landscape_1778431082983.png"
+  },
+  {
+    "id": "arashiyama-bamboo-grove",
+    "name": "Arashiyama Bamboo Grove",
+    "lat": 35.017,
+    "lng": 135.6719,
+    "category": "natural",
+    "description": "A scenic bamboo forest path in western Kyoto with nearby temples, river walks, and traditional streets.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Sagaogurayama Tabuchiyamacho, Ukyo Ward, Kyoto",
+    "tips": [
+      "Arrive early",
+      "Pair with Tenryu-ji Temple"
+    ],
+    "nearby": [
+      "Tenryu-ji Temple",
+      "Togetsukyo Bridge",
+      "Iwatayama Monkey Park"
+    ],
+    "image": "assets/images/japan_landscape_1778431082983.png"
+  },
+  {
+    "id": "mount-fuji",
+    "name": "Mount Fuji",
+    "lat": 35.3606,
+    "lng": 138.7274,
+    "category": "mountains",
+    "description": "Japan iconic volcanic peak, visible from lake districts and climbed during the summer season.",
+    "rating": 4.8,
+    "openingHours": "Trails seasonal, usually July to September",
+    "entryFee": "Trail donation recommended",
+    "address": "Shizuoka and Yamanashi Prefectures",
+    "tips": [
+      "Check weather visibility",
+      "Book huts early in climbing season"
+    ],
+    "nearby": [
+      "Lake Kawaguchi",
+      "Chureito Pagoda",
+      "Fuji Five Lakes"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Mount_Fuji_from_Hotel_Mt_Fuji_1999-11-13.jpg/960px-Mount_Fuji_from_Hotel_Mt_Fuji_1999-11-13.jpg"
+  }
+]

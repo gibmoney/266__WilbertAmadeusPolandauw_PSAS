@@ -1,0 +1,66 @@
+[
+  {
+    "id": "sydney-opera-house",
+    "name": "Sydney Opera House",
+    "lat": -33.8568,
+    "lng": 151.2153,
+    "category": "architecture",
+    "description": "A harborside performing arts landmark with distinctive white shells and waterfront views.",
+    "rating": 4.8,
+    "openingHours": "Tours and shows by schedule",
+    "entryFee": "Exterior free, tours ticketed",
+    "address": "Bennelong Point, Sydney",
+    "tips": [
+      "Walk from Circular Quay",
+      "See it from the ferry"
+    ],
+    "nearby": [
+      "Harbour Bridge",
+      "Royal Botanic Garden",
+      "The Rocks"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Sydney_Opera_House_Sails.jpg/960px-Sydney_Opera_House_Sails.jpg"
+  },
+  {
+    "id": "australia-national-museum",
+    "name": "National Museum of Australia",
+    "lat": -35.235,
+    "lng": 149.165,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Australia.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Canberra, Australia",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Melbourne_%28AU%29%2C_Melbourne_City_Centre_--_2019_--_1493-7.jpg/960px-Melbourne_%28AU%29%2C_Melbourne_City_Centre_--_2019_--_1493-7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+    "id": "australia-historical-center",
+    "name": "Historical Center of Australia",
+    "lat": -35.2,
+    "lng": 149.2,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Australia.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Canberra, Australia",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/JohnCurtin.jpg/960px-JohnCurtin.jpg"
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "bangui-city-highlights",
+    "name": "Bangui City Highlights",
+    "lat": 4.37,
+    "lng": 18.58,
+    "category": "city",
+    "description": "A simple starter destination for exploring Central African Republic, centered around Bangui and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Bangui, Central African Republic",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Central_African_Republic_single_age_population_pyramid_2020.png/960px-Central_African_Republic_single_age_population_pyramid_2020.png"
+  },
+  {
+    "id": "central-african-republic-national-museum",
+    "name": "National Museum of Central African Republic",
+    "lat": 4.405,
+    "lng": 18.615,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Central African Republic.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Bangui, Central African Republic",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Central_African_Republic_single_age_population_pyramid_2020.png/960px-Central_African_Republic_single_age_population_pyramid_2020.png"
+  },
+  {
+    "id": "central-african-republic-historical-center",
+    "name": "Historical Center of Central African Republic",
+    "lat": 4.44,
+    "lng": 18.65,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Central African Republic.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Bangui, Central African Republic",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Central_African_Republic_single_age_population_pyramid_2020.png/960px-Central_African_Republic_single_age_population_pyramid_2020.png"
+  }
+]

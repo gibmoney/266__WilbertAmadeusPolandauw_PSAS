@@ -1,0 +1,66 @@
+[
+  {
+    "id": "pristina-city-highlights",
+    "name": "Pristina City Highlights",
+    "lat": 42.67,
+    "lng": 21.17,
+    "category": "city",
+    "description": "A simple starter destination for exploring Kosovo, centered around Pristina and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Pristina, Kosovo",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Prishtina_seen_from_Mother_Theresa_Cathedral.jpg/960px-Prishtina_seen_from_Mother_Theresa_Cathedral.jpg"
+  },
+  {
+    "id": "kosovo-national-museum",
+    "name": "National Museum of Kosovo",
+    "lat": 42.705,
+    "lng": 21.205,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Kosovo.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Pristina, Kosovo",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Prishtina_seen_from_Mother_Theresa_Cathedral.jpg/960px-Prishtina_seen_from_Mother_Theresa_Cathedral.jpg"
+  },
+  {
+    "id": "kosovo-historical-center",
+    "name": "Historical Center of Kosovo",
+    "lat": 42.74,
+    "lng": 21.24,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Kosovo.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Pristina, Kosovo",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Prishtina_seen_from_Mother_Theresa_Cathedral.jpg/960px-Prishtina_seen_from_Mother_Theresa_Cathedral.jpg"
+  }
+]

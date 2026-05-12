@@ -1,0 +1,66 @@
+[
+  {
+    "id": "kuwait-city-city-highlights",
+    "name": "Kuwait City City Highlights",
+    "lat": 29.37,
+    "lng": 47.97,
+    "category": "city",
+    "description": "A simple starter destination for exploring Kuwait, centered around Kuwait City and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Kuwait City, Kuwait",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Kuwait_City_Skyline_1.jpg/960px-Kuwait_City_Skyline_1.jpg"
+  },
+  {
+    "id": "kuwait-national-museum",
+    "name": "National Museum of Kuwait",
+    "lat": 29.405,
+    "lng": 48.005,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Kuwait.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Kuwait City, Kuwait",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Kuwait_City_Skyline_1.jpg/960px-Kuwait_City_Skyline_1.jpg"
+  },
+  {
+    "id": "kuwait-historical-center",
+    "name": "Historical Center of Kuwait",
+    "lat": 29.44,
+    "lng": 48.04,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Kuwait.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Kuwait City, Kuwait",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Kuwait_City_Skyline_1.jpg/960px-Kuwait_City_Skyline_1.jpg"
+  }
+]

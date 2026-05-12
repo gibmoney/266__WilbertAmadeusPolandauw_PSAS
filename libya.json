@@ -1,0 +1,66 @@
+[
+  {
+    "id": "tripoli-city-highlights",
+    "name": "Tripoli City Highlights",
+    "lat": 32.88,
+    "lng": 13.17,
+    "category": "city",
+    "description": "A simple starter destination for exploring Libya, centered around Tripoli and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Tripoli, Libya",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Tripoli_cityscape.jpg/960px-Tripoli_cityscape.jpg"
+  },
+  {
+    "id": "libya-national-museum",
+    "name": "National Museum of Libya",
+    "lat": 32.915,
+    "lng": 13.205,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Libya.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Tripoli, Libya",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Tripoli_cityscape.jpg/960px-Tripoli_cityscape.jpg"
+  },
+  {
+    "id": "libya-historical-center",
+    "name": "Historical Center of Libya",
+    "lat": 32.95,
+    "lng": 13.24,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Libya.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Tripoli, Libya",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Tripoli_cityscape.jpg/960px-Tripoli_cityscape.jpg"
+  }
+]

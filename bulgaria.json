@@ -1,0 +1,66 @@
+[
+  {
+    "id": "sofia-city-highlights",
+    "name": "Sofia City Highlights",
+    "lat": 42.68,
+    "lng": 23.32,
+    "category": "city",
+    "description": "A simple starter destination for exploring Bulgaria, centered around Sofia and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Sofia, Bulgaria",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Russian_church_%2837591925970%29.jpg/960px-Russian_church_%2837591925970%29.jpg"
+  },
+  {
+    "id": "bulgaria-national-museum",
+    "name": "National Museum of Bulgaria",
+    "lat": 42.715,
+    "lng": 23.355,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Bulgaria.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Sofia, Bulgaria",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Sofia_-_National_Museum_of_History.jpg/960px-Sofia_-_National_Museum_of_History.jpg"
+  },
+  {
+    "id": "bulgaria-historical-center",
+    "name": "Historical Center of Bulgaria",
+    "lat": 42.75,
+    "lng": 23.39,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Bulgaria.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Sofia, Bulgaria",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Old_town_Sozopol.jpg/960px-Old_town_Sozopol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+]

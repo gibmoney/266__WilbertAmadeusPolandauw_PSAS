@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Account | Wandr</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="auth">
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main navigation">
+        <a class="brand" href="index.html">Wandr</a>
+        <div class="nav-links" id="site-menu">
+          <a href="index.html">Home</a>
+          <a href="countries.html">Countries</a>
+          <a href="map.html">Map</a>
+          <a href="about.html">About</a>
+          <a href="auth.html" aria-current="page">Auth</a>
+        </div>
+        <form class="nav-search" data-search-form>
+          <input type="search" placeholder="Search destinations" aria-label="Search" />
+          <button type="submit">Search</button>
+        </form>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+      </nav>
+    </header>
+
+    <main class="auth-page">
+      <section class="auth-shell" aria-labelledby="auth-title">
+        <div class="auth-intro">
+          <p class="auth-kicker">Demo account</p>
+          <h1 id="auth-title">Create your Wandr profile.</h1>
+          <p>
+            This mockup lets visitors practice creating an account for a travel explorer without saving personal data,
+            contacting a server, or connecting to any external authentication API.
+          </p>
+          <div class="auth-note" role="note">
+            <strong>Demo only</strong>
+            <span>The form creates a local confirmation message only. It does not store, send, or remember account data.</span>
+          </div>
+        </div>
+
+        <form class="auth-card" data-auth-form>
+          <div>
+            <h2>Create account</h2>
+            <p>Fill in the form and the page will show a local demo confirmation.</p>
+          </div>
+
+          <label>
+            Full name
+            <input name="name" type="text" autocomplete="name" placeholder="Wilbert" required />
+          </label>
+
+          <label>
+            Email
+            <input name="email" type="email" autocomplete="email" placeholder="wilbert@example.com" required />
+          </label>
+
+          <label>
+            Password
+            <input name="password" type="password" autocomplete="new-password" minlength="8" placeholder="At least 8 characters" required />
+          </label>
+
+          <label>
+            Travel style
+            <select name="travelStyle" required>
+              <option value="">Choose a style</option>
+              <option>Nature explorer</option>
+              <option>Food hunter</option>
+              <option>City walker</option>
+              <option>Culture seeker</option>
+            </select>
+          </label>
+
+          <label class="auth-check">
+            <input type="checkbox" required />
+            <span>I understand this is only a demo and no account data is stored.</span>
+          </label>
+
+          <button type="submit">Create demo account</button>
+          <p class="auth-status" data-auth-status aria-live="polite"></p>
+        </form>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div><h3>Wandr</h3><p>Plain frontend travel exploration.</p></div>
+        <div><h4>Explore</h4><a href="index.html">Home</a><a href="countries.html">Countries</a></div>
+        <div><h4>Maps</h4><a href="map.html">World explorer</a><a href="search.html">Search</a></div>
+        <div><h4>Account</h4><a href="auth.html">Create demo account</a></div>
+      </div>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>

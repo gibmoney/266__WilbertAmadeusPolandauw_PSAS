@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Country | Wandr</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="country">
+    <header class="site-header"><nav class="navbar" aria-label="Main navigation"><a class="brand" href="index.html">Wandr</a><div class="nav-links" id="site-menu"><a href="index.html">Home</a><a href="countries.html" aria-current="page">Countries</a><a href="map.html">Map</a><a href="about.html">About</a><a href="auth.html">Auth</a></div><form class="nav-search" data-search-form><input type="search" placeholder="Search destinations" aria-label="Search" /><button type="submit">Search</button></form><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button></nav></header>
+    <main id="country-root"></main>
+    <footer class="site-footer"><div class="footer-grid"><div><h3>Wandr</h3><p>Country facts, destinations, and maps.</p></div><div><h4>Explore</h4><a href="countries.html">All countries</a><a href="map.html">World map</a></div><div><h4>Examples</h4><a href="country.html?id=japan">Japan</a><a href="destination.html?id=fushimi-inari">Fushimi Inari</a></div><div><h4>About</h4><a href="about.html">About</a></div></div></footer>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="app.js"></script>
+  </body>
+</html>

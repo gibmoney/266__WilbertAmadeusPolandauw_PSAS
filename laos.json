@@ -1,0 +1,66 @@
+[
+  {
+    "id": "vientiane-city-highlights",
+    "name": "Vientiane City Highlights",
+    "lat": 17.97,
+    "lng": 102.6,
+    "category": "city",
+    "description": "A simple starter destination for exploring Laos, centered around Vientiane and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Vientiane, Laos",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/en/thumb/2/28/Vientiane_-_Patuxai_-_0003.jpg/960px-Vientiane_-_Patuxai_-_0003.jpg"
+  },
+  {
+    "id": "laos-national-museum",
+    "name": "National Museum of Laos",
+    "lat": 18.005,
+    "lng": 102.635,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Laos.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Vientiane, Laos",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/en/thumb/2/28/Vientiane_-_Patuxai_-_0003.jpg/960px-Vientiane_-_Patuxai_-_0003.jpg"
+  },
+  {
+    "id": "laos-historical-center",
+    "name": "Historical Center of Laos",
+    "lat": 18.04,
+    "lng": 102.67,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Laos.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Vientiane, Laos",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/en/thumb/2/28/Vientiane_-_Patuxai_-_0003.jpg/960px-Vientiane_-_Patuxai_-_0003.jpg"
+  }
+]

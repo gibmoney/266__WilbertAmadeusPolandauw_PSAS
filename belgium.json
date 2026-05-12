@@ -1,0 +1,66 @@
+[
+  {
+    "id": "brussels-city-highlights",
+    "name": "Brussels City Highlights",
+    "lat": 50.83,
+    "lng": 4.33,
+    "category": "city",
+    "description": "A simple starter destination for exploring Belgium, centered around Brussels and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Brussels, Belgium",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Grand_Place_Bruselas_2.jpg/960px-Grand_Place_Bruselas_2.jpg"
+  },
+  {
+    "id": "belgium-national-museum",
+    "name": "National Museum of Belgium",
+    "lat": 50.865,
+    "lng": 4.365,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Belgium.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Brussels, Belgium",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Mus%C3%A9e_BNB.png/960px-Mus%C3%A9e_BNB.png"
+  },
+  {
+    "id": "belgium-historical-center",
+    "name": "Historical Center of Belgium",
+    "lat": 50.9,
+    "lng": 4.4,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Belgium.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Brussels, Belgium",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Old_town_hall_and_belfry_of_Lo_%28DSCF9552%29.jpg/960px-Old_town_hall_and_belfry_of_Lo_%28DSCF9552%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+]

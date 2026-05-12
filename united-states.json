@@ -1,0 +1,67 @@
+[
+  {
+    "id": "grand-canyon",
+    "name": "Grand Canyon South Rim",
+    "lat": 36.0544,
+    "lng": -112.1401,
+    "category": "natural",
+    "description": "A vast canyon landscape with overlooks, hiking trails, and layered desert geology.",
+    "rating": 4.9,
+    "openingHours": "Open 24 hours",
+    "entryFee": "National park pass required",
+    "address": "Arizona, United States",
+    "tips": [
+      "Watch sunrise from Mather Point",
+      "Carry water on trails"
+    ],
+    "nearby": [
+      "Mather Point",
+      "Desert View Drive",
+      "Bright Angel Trail"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/USA_09847_Grand_Canyon_Luca_Galuzzi_2007.jpg/960px-USA_09847_Grand_Canyon_Luca_Galuzzi_2007.jpg"
+  },
+  {
+    "id": "statue-of-liberty",
+    "name": "Statue of Liberty",
+    "lat": 40.6892,
+    "lng": -74.0445,
+    "category": "cultural",
+    "description": "A historic harbor monument and museum reached by ferry from New York or New Jersey.",
+    "rating": 4.6,
+    "openingHours": "Ferry schedule varies",
+    "entryFee": "Ferry ticket required",
+    "address": "Liberty Island, New York",
+    "tips": [
+      "Book crown tickets far ahead",
+      "Combine with Ellis Island"
+    ],
+    "nearby": [
+      "Ellis Island",
+      "Battery Park",
+      "Lower Manhattan"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Front_view_of_Statue_of_Liberty_%28cropped%29.jpg/960px-Front_view_of_Statue_of_Liberty_%28cropped%29.jpg"
+  },
+  {
+    "id": "united-states-national-museum",
+    "name": "National Museum of United States",
+    "lat": 38.96,
+    "lng": -76.98,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of United States.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Washington, D.C., United States",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/USA_09847_Grand_Canyon_Luca_Galuzzi_2007.jpg/960px-USA_09847_Grand_Canyon_Luca_Galuzzi_2007.jpg"
+  }
+]

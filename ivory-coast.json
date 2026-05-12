@@ -1,0 +1,66 @@
+[
+  {
+    "id": "yamoussoukro-city-highlights",
+    "name": "Yamoussoukro City Highlights",
+    "lat": 6.82,
+    "lng": -5.27,
+    "category": "city",
+    "description": "A simple starter destination for exploring Ivory Coast, centered around Yamoussoukro and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Yamoussoukro, Ivory Coast",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Yamoussoukro_panorama.jpg/960px-Yamoussoukro_panorama.jpg"
+  },
+  {
+    "id": "ivory-coast-national-museum",
+    "name": "National Museum of Ivory Coast",
+    "lat": 6.855,
+    "lng": -5.235,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Ivory Coast.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Yamoussoukro, Ivory Coast",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Yamoussoukro_panorama.jpg/960px-Yamoussoukro_panorama.jpg"
+  },
+  {
+    "id": "ivory-coast-historical-center",
+    "name": "Historical Center of Ivory Coast",
+    "lat": 6.89,
+    "lng": -5.2,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Ivory Coast.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Yamoussoukro, Ivory Coast",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Yamoussoukro_panorama.jpg/960px-Yamoussoukro_panorama.jpg"
+  }
+]

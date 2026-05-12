@@ -1,0 +1,66 @@
+[
+  {
+    "id": "praia-city-highlights",
+    "name": "Praia City Highlights",
+    "lat": 14.92,
+    "lng": -23.52,
+    "category": "city",
+    "description": "A simple starter destination for exploring Cape Verde, centered around Praia and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Praia, Cape Verde",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Pal%C3%A1cio_da_Cultura%2C_Praia%2C_Cape_Verde.jpg/960px-Pal%C3%A1cio_da_Cultura%2C_Praia%2C_Cape_Verde.jpg"
+  },
+  {
+    "id": "cape-verde-national-museum",
+    "name": "National Museum of Cape Verde",
+    "lat": 14.955,
+    "lng": -23.485,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Cape Verde.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Praia, Cape Verde",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Pal%C3%A1cio_da_Cultura%2C_Praia%2C_Cape_Verde.jpg/960px-Pal%C3%A1cio_da_Cultura%2C_Praia%2C_Cape_Verde.jpg"
+  },
+  {
+    "id": "cape-verde-historical-center",
+    "name": "Historical Center of Cape Verde",
+    "lat": 14.99,
+    "lng": -23.45,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Cape Verde.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Praia, Cape Verde",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Pal%C3%A1cio_da_Cultura%2C_Praia%2C_Cape_Verde.jpg/960px-Pal%C3%A1cio_da_Cultura%2C_Praia%2C_Cape_Verde.jpg"
+  }
+]

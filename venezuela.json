@@ -1,0 +1,66 @@
+[
+  {
+    "id": "caracas-city-highlights",
+    "name": "Caracas City Highlights",
+    "lat": 10.48,
+    "lng": -66.87,
+    "category": "city",
+    "description": "A simple starter destination for exploring Venezuela, centered around Caracas and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Caracas, Venezuela",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Caracas_desde_el_%C3%A1vila.jpg/960px-Caracas_desde_el_%C3%A1vila.jpg"
+  },
+  {
+    "id": "venezuela-national-museum",
+    "name": "National Museum of Venezuela",
+    "lat": 10.515,
+    "lng": -66.835,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Venezuela.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Caracas, Venezuela",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Caracas_desde_el_%C3%A1vila.jpg/960px-Caracas_desde_el_%C3%A1vila.jpg"
+  },
+  {
+    "id": "venezuela-historical-center",
+    "name": "Historical Center of Venezuela",
+    "lat": 10.55,
+    "lng": -66.8,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Venezuela.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Caracas, Venezuela",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Caracas_desde_el_%C3%A1vila.jpg/960px-Caracas_desde_el_%C3%A1vila.jpg"
+  }
+]

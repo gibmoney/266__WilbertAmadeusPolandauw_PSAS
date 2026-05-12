@@ -1,0 +1,66 @@
+[
+  {
+    "id": "n-djamena-city-highlights",
+    "name": "N'Djamena City Highlights",
+    "lat": 12.1,
+    "lng": 15.03,
+    "category": "city",
+    "description": "A simple starter destination for exploring Chad, centered around N'Djamena and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "N'Djamena, Chad",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Building_of_National_Assembly_DJAMENA.jpg/960px-Building_of_National_Assembly_DJAMENA.jpg"
+  },
+  {
+    "id": "chad-national-museum",
+    "name": "National Museum of Chad",
+    "lat": 12.135,
+    "lng": 15.065,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Chad.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "N'Djamena, Chad",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Building_of_National_Assembly_DJAMENA.jpg/960px-Building_of_National_Assembly_DJAMENA.jpg"
+  },
+  {
+    "id": "chad-historical-center",
+    "name": "Historical Center of Chad",
+    "lat": 12.17,
+    "lng": 15.1,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Chad.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "N'Djamena, Chad",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Building_of_National_Assembly_DJAMENA.jpg/960px-Building_of_National_Assembly_DJAMENA.jpg"
+  }
+]

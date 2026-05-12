@@ -1,0 +1,81 @@
+[
+  {
+    "id": "tashkent-city-highlights",
+    "name": "Tashkent City Highlights",
+    "lat": 41.32,
+    "lng": 69.25,
+    "category": "city",
+    "description": "A simple starter destination for exploring Uzbekistan, centered around Tashkent and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Tashkent, Uzbekistan",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f6/Nest_One_Tashkent.jpg/960px-Nest_One_Tashkent.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Barakhan_Madrasah_Tashkent.jpg/960px-Barakhan_Madrasah_Tashkent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Alisher_Navoi_Opera_and_Ballet_Theatre%2C_Tashkent.jpg/960px-Alisher_Navoi_Opera_and_Ballet_Theatre%2C_Tashkent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Hotel_Uzbekistan.jpg/960px-Hotel_Uzbekistan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  {
+    "id": "uzbekistan-national-museum",
+    "name": "National Museum of Uzbekistan",
+    "lat": 41.355,
+    "lng": 69.285,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Uzbekistan.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Tashkent, Uzbekistan",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f6/Nest_One_Tashkent.jpg/960px-Nest_One_Tashkent.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Barakhan_Madrasah_Tashkent.jpg/960px-Barakhan_Madrasah_Tashkent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Alisher_Navoi_Opera_and_Ballet_Theatre%2C_Tashkent.jpg/960px-Alisher_Navoi_Opera_and_Ballet_Theatre%2C_Tashkent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Hotel_Uzbekistan.jpg/960px-Hotel_Uzbekistan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  {
+    "id": "uzbekistan-historical-center",
+    "name": "Historical Center of Uzbekistan",
+    "lat": 41.39,
+    "lng": 69.32,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Uzbekistan.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Tashkent, Uzbekistan",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f6/Nest_One_Tashkent.jpg/960px-Nest_One_Tashkent.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Barakhan_Madrasah_Tashkent.jpg/960px-Barakhan_Madrasah_Tashkent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Alisher_Navoi_Opera_and_Ballet_Theatre%2C_Tashkent.jpg/960px-Alisher_Navoi_Opera_and_Ballet_Theatre%2C_Tashkent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Hotel_Uzbekistan.jpg/960px-Hotel_Uzbekistan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  }
+]

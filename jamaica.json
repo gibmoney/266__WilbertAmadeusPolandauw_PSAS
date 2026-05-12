@@ -1,0 +1,66 @@
+[
+  {
+    "id": "kingston-city-highlights",
+    "name": "Kingston City Highlights",
+    "lat": 17.99702,
+    "lng": -76.79358,
+    "category": "city",
+    "description": "A simple starter destination for exploring Jamaica, centered around Kingston and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Kingston, Jamaica",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/PortofKingston.jpg"
+  },
+  {
+    "id": "jamaica-national-museum",
+    "name": "National Museum of Jamaica",
+    "lat": 18.03202,
+    "lng": -76.75858,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Jamaica.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Kingston, Jamaica",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/PortofKingston.jpg"
+  },
+  {
+    "id": "jamaica-historical-center",
+    "name": "Historical Center of Jamaica",
+    "lat": 18.06702,
+    "lng": -76.72358,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Jamaica.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Kingston, Jamaica",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/PortofKingston.jpg"
+  }
+]

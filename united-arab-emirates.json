@@ -1,0 +1,66 @@
+[
+  {
+    "id": "abu-dhabi-city-highlights",
+    "name": "Abu Dhabi City Highlights",
+    "lat": 24.47,
+    "lng": 54.37,
+    "category": "city",
+    "description": "A simple starter destination for exploring United Arab Emirates, centered around Abu Dhabi and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Abu Dhabi, United Arab Emirates",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Abu_dhabi_skylines_2014.jpg/960px-Abu_dhabi_skylines_2014.jpg"
+  },
+  {
+    "id": "united-arab-emirates-national-museum",
+    "name": "National Museum of United Arab Emirates",
+    "lat": 24.505,
+    "lng": 54.405,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of United Arab Emirates.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Abu Dhabi, United Arab Emirates",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Abu_dhabi_skylines_2014.jpg/960px-Abu_dhabi_skylines_2014.jpg"
+  },
+  {
+    "id": "united-arab-emirates-historical-center",
+    "name": "Historical Center of United Arab Emirates",
+    "lat": 24.54,
+    "lng": 54.44,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of United Arab Emirates.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Abu Dhabi, United Arab Emirates",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Abu_dhabi_skylines_2014.jpg/960px-Abu_dhabi_skylines_2014.jpg"
+  }
+]

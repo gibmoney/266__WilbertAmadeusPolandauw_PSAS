@@ -1,0 +1,66 @@
+[
+  {
+    "id": "bridgetown-city-highlights",
+    "name": "Bridgetown City Highlights",
+    "lat": 13.1,
+    "lng": -59.62,
+    "category": "city",
+    "description": "A simple starter destination for exploring Barbados, centered around Bridgetown and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Bridgetown, Barbados",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Bridgetown2.jpg/960px-Bridgetown2.jpg"
+  },
+  {
+    "id": "barbados-national-museum",
+    "name": "National Museum of Barbados",
+    "lat": 13.135,
+    "lng": -59.585,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Barbados.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Bridgetown, Barbados",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Barbados_Museum_of_Parliament_and_the_National_Heroes_Gallery_-_panoramio.jpg/960px-Barbados_Museum_of_Parliament_and_the_National_Heroes_Gallery_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+    "id": "barbados-historical-center",
+    "name": "Historical Center of Barbados",
+    "lat": 13.17,
+    "lng": -59.55,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Barbados.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Bridgetown, Barbados",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Bridgetown2.jpg/960px-Bridgetown2.jpg"
+  }
+]

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wandr Explorer</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main navigation">
+        <a class="brand" href="index.html">Wandr</a>
+        <div class="nav-links" id="site-menu">
+          <a href="index.html">Home</a>
+          <a href="countries.html">Countries</a>
+          <a href="map.html">Map</a>
+          <a href="about.html">About</a>
+          <a href="auth.html">Auth</a>
+        </div>
+        <form class="nav-search" data-search-form>
+          <input type="search" placeholder="Search destinations" aria-label="Search" />
+          <button type="submit">Search</button>
+        </form>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+      </nav>
+    </header>
+    <main>
+      <section class="page-title">
+        <h1>Wandr is now the travel explorer.</h1>
+        <p>The old planner page has been replaced by the requested country directory, destination pages, search, and map explorer.</p>
+        <p><a class="button" href="index.html">Go to home</a> <a class="button secondary" href="map.html">Open map</a></p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div><h3>Wandr</h3><p>Static travel explorer with Leaflet maps and JSON data.</p></div>
+        <div><h4>Explore</h4><a href="countries.html">Countries</a><a href="map.html">Map</a></div>
+        <div><h4>Examples</h4><a href="country.html?id=japan">Japan</a><a href="destination.html?id=fushimi-inari">Fushimi Inari</a></div>
+        <div><h4>About</h4><a href="about.html">About</a></div>
+      </div>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>

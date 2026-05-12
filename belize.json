@@ -1,0 +1,66 @@
+[
+  {
+    "id": "belmopan-city-highlights",
+    "name": "Belmopan City Highlights",
+    "lat": 17.25,
+    "lng": -88.77,
+    "category": "city",
+    "description": "A simple starter destination for exploring Belize, centered around Belmopan and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Belmopan, Belize",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/National_Assembly_Building%2C_Belize.png/960px-National_Assembly_Building%2C_Belize.png"
+  },
+  {
+    "id": "belize-national-museum",
+    "name": "National Museum of Belize",
+    "lat": 17.285,
+    "lng": -88.735,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Belize.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Belmopan, Belize",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Museum_of_Belize_2.jpg/960px-Museum_of_Belize_2.jpg"
+  },
+  {
+    "id": "belize-historical-center",
+    "name": "Historical Center of Belize",
+    "lat": 17.32,
+    "lng": -88.7,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Belize.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Belmopan, Belize",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/National_Assembly_Building%2C_Belize.png/960px-National_Assembly_Building%2C_Belize.png"
+  }
+]

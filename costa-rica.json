@@ -1,0 +1,66 @@
+[
+  {
+    "id": "san-jose-city-highlights",
+    "name": "San José City Highlights",
+    "lat": 9.93,
+    "lng": -84.09,
+    "category": "city",
+    "description": "A simple starter destination for exploring Costa Rica, centered around San José and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "San José, Costa Rica",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Ciudad_de_San_Jos%C3%A9.png"
+  },
+  {
+    "id": "costa-rica-national-museum",
+    "name": "National Museum of Costa Rica",
+    "lat": 9.965,
+    "lng": -84.055,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Costa Rica.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "San José, Costa Rica",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Ciudad_de_San_Jos%C3%A9.png"
+  },
+  {
+    "id": "costa-rica-historical-center",
+    "name": "Historical Center of Costa Rica",
+    "lat": 10,
+    "lng": -84.02,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Costa Rica.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "San José, Costa Rica",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Ciudad_de_San_Jos%C3%A9.png"
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "ouagadougou-city-highlights",
+    "name": "Ouagadougou City Highlights",
+    "lat": 12.37,
+    "lng": -1.52,
+    "category": "city",
+    "description": "A simple starter destination for exploring Burkina Faso, centered around Ouagadougou and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Ouagadougou, Burkina Faso",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/OUAGADOUGOU3.JPG/960px-OUAGADOUGOU3.JPG"
+  },
+  {
+    "id": "burkina-faso-national-museum",
+    "name": "National Museum of Burkina Faso",
+    "lat": 12.405,
+    "lng": -1.485,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Burkina Faso.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Ouagadougou, Burkina Faso",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/OUAGADOUGOU3.JPG/960px-OUAGADOUGOU3.JPG"
+  },
+  {
+    "id": "burkina-faso-historical-center",
+    "name": "Historical Center of Burkina Faso",
+    "lat": 12.44,
+    "lng": -1.45,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Burkina Faso.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Ouagadougou, Burkina Faso",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/OUAGADOUGOU3.JPG/960px-OUAGADOUGOU3.JPG"
+  }
+]

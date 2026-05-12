@@ -1,0 +1,66 @@
+[
+  {
+    "id": "yerevan-city-highlights",
+    "name": "Yerevan City Highlights",
+    "lat": 40.17,
+    "lng": 44.5,
+    "category": "city",
+    "description": "A simple starter destination for exploring Armenia, centered around Yerevan and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Yerevan, Armenia",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Mount_Ararat_and_the_Yerevan_skyline_%28June_2018%29.jpg/960px-Mount_Ararat_and_the_Yerevan_skyline_%28June_2018%29.jpg"
+  },
+  {
+    "id": "armenia-national-museum",
+    "name": "National Museum of Armenia",
+    "lat": 40.205,
+    "lng": 44.535,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Armenia.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Yerevan, Armenia",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/2014_Erywa%C5%84%2C_Narodowa_Galeria_Armenii_i_Muzeum_Historii_Armenii_%2802%29.jpg/960px-2014_Erywa%C5%84%2C_Narodowa_Galeria_Armenii_i_Muzeum_Historii_Armenii_%2802%29.jpg"
+  },
+  {
+    "id": "armenia-historical-center",
+    "name": "Historical Center of Armenia",
+    "lat": 40.24,
+    "lng": 44.57,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Armenia.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Yerevan, Armenia",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/2014%2C_Armenian_Historical_Time_Line%2C_Ararat_Community_Center_-_panoramio.jpg/960px-2014%2C_Armenian_Historical_Time_Line%2C_Ararat_Community_Center_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+]

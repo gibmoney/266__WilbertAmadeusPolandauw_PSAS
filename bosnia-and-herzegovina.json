@@ -1,0 +1,66 @@
+[
+  {
+    "id": "sarajevo-city-highlights",
+    "name": "Sarajevo City Highlights",
+    "lat": 43.87,
+    "lng": 18.42,
+    "category": "city",
+    "description": "A simple starter destination for exploring Bosnia and Herzegovina, centered around Sarajevo and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Sarajevo, Bosnia and Herzegovina",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Sarajevo_City_Panorama.JPG/960px-Sarajevo_City_Panorama.JPG"
+  },
+  {
+    "id": "bosnia-and-herzegovina-national-museum",
+    "name": "National Museum of Bosnia And Herzegovina",
+    "lat": 43.905,
+    "lng": 18.455,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Bosnia And Herzegovina.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Sarajevo, Bosnia and Herzegovina",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/National_Museum_of_BiH_Aerial.JPG/960px-National_Museum_of_BiH_Aerial.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+    "id": "bosnia-and-herzegovina-historical-center",
+    "name": "Historical Center of Bosnia And Herzegovina",
+    "lat": 43.94,
+    "lng": 18.49,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Bosnia And Herzegovina.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Sarajevo, Bosnia and Herzegovina",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Historical_Museum_of_Bosnia_and_Herzegovina_by_architect_Boris_Maga%C5%A1_1963.jpg/960px-Historical_Museum_of_Bosnia_and_Herzegovina_by_architect_Boris_Maga%C5%A1_1963.jpg"
+  }
+]

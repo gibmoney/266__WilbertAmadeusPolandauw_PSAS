@@ -1,0 +1,66 @@
+[
+  {
+    "id": "manila-city-highlights",
+    "name": "Manila City Highlights",
+    "lat": 14.6,
+    "lng": 120.97,
+    "category": "city",
+    "description": "A simple starter destination for exploring Philippines, centered around Manila and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Manila, Philippines",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Cityscape_of_Manila%2C_2025_%2801%29.jpg/960px-Cityscape_of_Manila%2C_2025_%2801%29.jpg"
+  },
+  {
+    "id": "philippines-national-museum",
+    "name": "National Museum of Philippines",
+    "lat": 14.635,
+    "lng": 121.005,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Philippines.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Manila, Philippines",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Cityscape_of_Manila%2C_2025_%2801%29.jpg/960px-Cityscape_of_Manila%2C_2025_%2801%29.jpg"
+  },
+  {
+    "id": "philippines-historical-center",
+    "name": "Historical Center of Philippines",
+    "lat": 14.67,
+    "lng": 121.04,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Philippines.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Manila, Philippines",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Cityscape_of_Manila%2C_2025_%2801%29.jpg/960px-Cityscape_of_Manila%2C_2025_%2801%29.jpg"
+  }
+]

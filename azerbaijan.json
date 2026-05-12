@@ -1,0 +1,66 @@
+[
+  {
+    "id": "baku-city-highlights",
+    "name": "Baku City Highlights",
+    "lat": 40.38,
+    "lng": 49.87,
+    "category": "city",
+    "description": "A simple starter destination for exploring Azerbaijan, centered around Baku and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Baku, Azerbaijan",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Baku_Montage.jpg/960px-Baku_Montage.jpg"
+  },
+  {
+    "id": "azerbaijan-national-museum",
+    "name": "National Museum of Azerbaijan",
+    "lat": 40.415,
+    "lng": 49.905,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Azerbaijan.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Baku, Azerbaijan",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/National_Museum_of_History_of_Azerbaijan_11.JPG/960px-National_Museum_of_History_of_Azerbaijan_11.JPG"
+  },
+  {
+    "id": "azerbaijan-historical-center",
+    "name": "Historical Center of Azerbaijan",
+    "lat": 40.45,
+    "lng": 49.94,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Azerbaijan.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Baku, Azerbaijan",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d3/Heydar_Aliyev_Cultural_Center.jpg/960px-Heydar_Aliyev_Cultural_Center.jpg"
+  }
+]

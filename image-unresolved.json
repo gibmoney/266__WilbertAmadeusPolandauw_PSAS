@@ -1,0 +1,252 @@
+[
+  {
+    "id": "luanda-city-highlights",
+    "name": "Luanda City Highlights",
+    "countryName": "Angola",
+    "category": "city",
+    "attemptedQueries": [
+      "Luanda, Angola",
+      "Luanda, Angola Angola"
+    ]
+  },
+  {
+    "id": "nassau-city-highlights",
+    "name": "Nassau City Highlights",
+    "countryName": "Bahamas",
+    "category": "city",
+    "attemptedQueries": [
+      "Nassau, Bahamas",
+      "Nassau, Bahamas Bahamas"
+    ]
+  },
+  {
+    "id": "porto-novo-city-highlights",
+    "name": "Porto-Novo City Highlights",
+    "countryName": "Benin",
+    "category": "city",
+    "attemptedQueries": [
+      "Porto-Novo, Benin",
+      "Porto-Novo, Benin Benin"
+    ]
+  },
+  {
+    "id": "sofia-city-highlights",
+    "name": "Sofia City Highlights",
+    "countryName": "Bulgaria",
+    "category": "city",
+    "attemptedQueries": [
+      "Sofia, Bulgaria",
+      "Sofia, Bulgaria Bulgaria"
+    ]
+  },
+  {
+    "id": "praia-city-highlights",
+    "name": "Praia City Highlights",
+    "countryName": "Cape Verde",
+    "category": "city",
+    "attemptedQueries": [
+      "Praia, Cape Verde",
+      "Praia, Cape Verde Cape Verde"
+    ]
+  },
+  {
+    "id": "bogota-city-highlights",
+    "name": "Bogotá City Highlights",
+    "countryName": "Colombia",
+    "category": "city",
+    "attemptedQueries": [
+      "Bogotá, Colombia",
+      "Bogotá, Colombia Colombia"
+    ]
+  },
+  {
+    "id": "copenhagen-city-highlights",
+    "name": "Copenhagen City Highlights",
+    "countryName": "Denmark",
+    "category": "city",
+    "attemptedQueries": [
+      "Copenhagen, Denmark",
+      "Copenhagen, Denmark Denmark"
+    ]
+  },
+  {
+    "id": "ciudad-de-la-paz-city-highlights",
+    "name": "Ciudad de la Paz City Highlights",
+    "countryName": "Equatorial Guinea",
+    "category": "city",
+    "attemptedQueries": [
+      "Ciudad de la Paz, Equatorial Guinea",
+      "Ciudad de la Paz, Equatorial Guinea Equatorial Guinea"
+    ]
+  },
+  {
+    "id": "helsinki-city-highlights",
+    "name": "Helsinki City Highlights",
+    "countryName": "Finland",
+    "category": "city",
+    "attemptedQueries": [
+      "Helsinki, Finland",
+      "Helsinki, Finland Finland"
+    ]
+  },
+  {
+    "id": "athens-city-highlights",
+    "name": "Athens City Highlights",
+    "countryName": "Greece",
+    "category": "city",
+    "attemptedQueries": [
+      "Athens, Greece",
+      "Athens, Greece Greece"
+    ]
+  },
+  {
+    "id": "tegucigalpa-city-highlights",
+    "name": "Tegucigalpa City Highlights",
+    "countryName": "Honduras",
+    "category": "city",
+    "attemptedQueries": [
+      "Tegucigalpa, Honduras",
+      "Tegucigalpa, Honduras Honduras"
+    ]
+  },
+  {
+    "id": "jerusalem-city-highlights",
+    "name": "Jerusalem City Highlights",
+    "countryName": "Israel",
+    "category": "city",
+    "attemptedQueries": [
+      "Jerusalem, Israel",
+      "Jerusalem, Israel Israel"
+    ]
+  },
+  {
+    "id": "south-tarawa-city-highlights",
+    "name": "South Tarawa City Highlights",
+    "countryName": "Kiribati",
+    "category": "city",
+    "attemptedQueries": [
+      "South Tarawa, Kiribati",
+      "South Tarawa, Kiribati Kiribati"
+    ]
+  },
+  {
+    "id": "maseru-city-highlights",
+    "name": "Maseru City Highlights",
+    "countryName": "Lesotho",
+    "category": "city",
+    "attemptedQueries": [
+      "Maseru, Lesotho",
+      "Maseru, Lesotho Lesotho"
+    ]
+  },
+  {
+    "id": "lilongwe-city-highlights",
+    "name": "Lilongwe City Highlights",
+    "countryName": "Malawi",
+    "category": "city",
+    "attemptedQueries": [
+      "Lilongwe, Malawi",
+      "Lilongwe, Malawi Malawi"
+    ]
+  },
+  {
+    "id": "nouakchott-city-highlights",
+    "name": "Nouakchott City Highlights",
+    "countryName": "Mauritania",
+    "category": "city",
+    "attemptedQueries": [
+      "Nouakchott, Mauritania",
+      "Nouakchott, Mauritania Mauritania"
+    ]
+  },
+  {
+    "id": "windhoek-city-highlights",
+    "name": "Windhoek City Highlights",
+    "countryName": "Namibia",
+    "category": "city",
+    "attemptedQueries": [
+      "Windhoek, Namibia",
+      "Windhoek, Namibia Namibia"
+    ]
+  },
+  {
+    "id": "amsterdam-city-highlights",
+    "name": "Amsterdam City Highlights",
+    "countryName": "Netherlands",
+    "category": "city",
+    "attemptedQueries": [
+      "Amsterdam, Netherlands",
+      "Amsterdam, Netherlands Netherlands"
+    ]
+  },
+  {
+    "id": "muscat-city-highlights",
+    "name": "Muscat City Highlights",
+    "countryName": "Oman",
+    "category": "city",
+    "attemptedQueries": [
+      "Muscat, Oman",
+      "Muscat, Oman Oman"
+    ]
+  },
+  {
+    "id": "doha-city-highlights",
+    "name": "Doha City Highlights",
+    "countryName": "Qatar",
+    "category": "city",
+    "attemptedQueries": [
+      "Doha, Qatar",
+      "Doha, Qatar Qatar"
+    ]
+  },
+  {
+    "id": "riyadh-city-highlights",
+    "name": "Riyadh City Highlights",
+    "countryName": "Saudi Arabia",
+    "category": "city",
+    "attemptedQueries": [
+      "Riyadh, Saudi Arabia",
+      "Riyadh, Saudi Arabia Saudi Arabia"
+    ]
+  },
+  {
+    "id": "seoul-city-highlights",
+    "name": "Seoul City Highlights",
+    "countryName": "South Korea",
+    "category": "city",
+    "attemptedQueries": [
+      "Seoul, South Korea",
+      "Seoul, South Korea South Korea"
+    ]
+  },
+  {
+    "id": "bangkok-city-highlights",
+    "name": "Bangkok City Highlights",
+    "countryName": "Thailand",
+    "category": "city",
+    "attemptedQueries": [
+      "Bangkok, Thailand",
+      "Bangkok, Thailand Thailand"
+    ]
+  },
+  {
+    "id": "abu-dhabi-city-highlights",
+    "name": "Abu Dhabi City Highlights",
+    "countryName": "United Arab Emirates",
+    "category": "city",
+    "attemptedQueries": [
+      "Abu Dhabi, United Arab Emirates",
+      "Abu Dhabi, United Arab Emirates United Arab Emirates"
+    ]
+  },
+  {
+    "id": "harare-city-highlights",
+    "name": "Harare City Highlights",
+    "countryName": "Zimbabwe",
+    "category": "city",
+    "attemptedQueries": [
+      "Harare, Zimbabwe",
+      "Harare, Zimbabwe Zimbabwe"
+    ]
+  }
+]

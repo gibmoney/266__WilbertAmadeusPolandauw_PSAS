@@ -1,0 +1,66 @@
+[
+  {
+    "id": "lima-city-highlights",
+    "name": "Lima City Highlights",
+    "lat": -12.05,
+    "lng": -77.05,
+    "category": "city",
+    "description": "A simple starter destination for exploring Peru, centered around Lima and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Lima, Peru",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg/960px-Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg"
+  },
+  {
+    "id": "peru-national-museum",
+    "name": "National Museum of Peru",
+    "lat": -12.015,
+    "lng": -77.015,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Peru.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Lima, Peru",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg/960px-Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg"
+  },
+  {
+    "id": "peru-historical-center",
+    "name": "Historical Center of Peru",
+    "lat": -11.98,
+    "lng": -76.98,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Peru.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Lima, Peru",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg/960px-Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg"
+  }
+]

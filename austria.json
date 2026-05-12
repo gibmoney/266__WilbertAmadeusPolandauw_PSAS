@@ -1,0 +1,66 @@
+[
+  {
+    "id": "vienna-city-highlights",
+    "name": "Vienna City Highlights",
+    "lat": 48.2,
+    "lng": 16.37,
+    "category": "city",
+    "description": "A simple starter destination for exploring Austria, centered around Vienna and nearby cultural landmarks.",
+    "rating": 4.2,
+    "openingHours": "Varies by attraction",
+    "entryFee": "Varies",
+    "address": "Vienna, Austria",
+    "tips": [
+      "Check local opening days",
+      "Start with the central district"
+    ],
+    "nearby": [
+      "Historic center",
+      "Main market",
+      "Local viewpoints"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Schoenbrunn_philharmoniker_2012.jpg/960px-Schoenbrunn_philharmoniker_2012.jpg"
+  },
+  {
+    "id": "austria-national-museum",
+    "name": "National Museum of Austria",
+    "lat": 48.235,
+    "lng": 16.405,
+    "category": "cultural",
+    "description": "A deep dive into the rich history and heritage of Austria.",
+    "rating": 4.5,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "entryFee": "Ticket required",
+    "address": "Vienna, Austria",
+    "tips": [
+      "Book tickets in advance",
+      "Guided tours available"
+    ],
+    "nearby": [
+      "City Center",
+      "Main Square"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Schoenbrunn_philharmoniker_2012.jpg/960px-Schoenbrunn_philharmoniker_2012.jpg"
+  },
+  {
+    "id": "austria-historical-center",
+    "name": "Historical Center of Austria",
+    "lat": 48.27,
+    "lng": 16.44,
+    "category": "city",
+    "description": "Explore the vibrant and historical heart of Austria.",
+    "rating": 4.6,
+    "openingHours": "Open 24 hours",
+    "entryFee": "Free",
+    "address": "Vienna, Austria",
+    "tips": [
+      "Wear comfortable walking shoes",
+      "Great for photography"
+    ],
+    "nearby": [
+      "Local Cafes",
+      "Boutique Shops"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Stralsund%2C_Altstadt_%282011-05-21%29_4.JPG/960px-Stralsund%2C_Altstadt_%282011-05-21%29_4.JPG"
+  }
+]

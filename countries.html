@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>All Countries | Wandr</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="countries">
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main navigation">
+        <a class="brand" href="index.html">Wandr</a>
+        <div class="nav-links" id="site-menu"><a href="index.html">Home</a><a href="countries.html" aria-current="page">Countries</a><a href="map.html">Map</a><a href="about.html">About</a><a href="auth.html">Auth</a></div>
+        <form class="nav-search" data-search-form><input type="search" placeholder="Search countries" aria-label="Search" /><button type="submit">Search</button></form>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+      </nav>
+    </header>
+    <main>
+      <section class="page-title"><h1>All Countries</h1><p>A full A-Z directory of 195 countries with flags, regions, and destination counts.</p></section>
+      <section class="filter-bar"><strong>Filter by continent</strong><select id="continent-filter"><option value="all">All continents</option><option>Africa</option><option>Americas</option><option>Asia</option><option>Europe</option><option>Oceania</option></select></section>
+      <nav class="alphabet-nav" id="alphabet-nav" aria-label="Alphabet jump navigation"></nav>
+      <section class="page-shell" id="countries-list"></section>
+    </main>
+    <footer class="site-footer"><div class="footer-grid"><div><h3>Wandr</h3><p>Browse country and destination data stored as local JSON.</p></div><div><h4>Explore</h4><a href="index.html">Home</a><a href="map.html">Map</a></div><div><h4>Data</h4><a href="country.html?id=japan">Japan</a><a href="country.html?id=france">France</a></div><div><h4>About</h4><a href="about.html">About Wandr</a></div></div></footer>
+    <script src="app.js"></script>
+  </body>
+</html>
